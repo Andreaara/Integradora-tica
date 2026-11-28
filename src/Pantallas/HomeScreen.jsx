@@ -14,14 +14,15 @@ export default function HomeScreen({
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6 mb-6">
           <div className="text-center sm:text-left">
             <span className="inline-block px-3 py-1 rounded-full bg-[#FFEBF3] border border-[#F8BBD0] text-xs font-semibold text-[#880E4F] mb-2">
-              Ética y Legislación en TI • Clave E-ELTI-3
+              Ética y Legislación en TI 
+              
             </span>
             <h1 className="michi-serif text-3xl sm:text-4xl font-bold text-[#4A2538] mb-2">
               Michi-Jardín Ético
             </h1>
             <p className="text-sm text-[#6D4C41] max-w-xl">
               Responde preguntas de opción múltiple a tu ritmo y cuida tu planta en su maceta
-              pastel para verla crecer desde semilla hasta florecer.
+               para verla crecer desde semilla hasta florecer.
             </p>
           </div>
           <PixelPlantPot growth={45} happy />
