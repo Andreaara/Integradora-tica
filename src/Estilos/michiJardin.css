@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.michi-jardin-root {
+  font-family: 'Poppins', sans-serif;
+  color: #4a2538;
+}
+
+.michi-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.michi-pixel-scene {
+  background: linear-gradient(180deg, #ffebf3 0%, #ffd6e7 48%, #e8d5f5 82%, #fff9fb 100%);
+  image-rendering: pixelated;
+}
+
+.michi-pixelated {
+  image-rendering: pixelated;
+}
+
+.michi-card {
+  background-color: rgba(255, 249, 251, 0.94);
+  backdrop-filter: blur(4px);
+  border: 2px solid #f8bbd0;
+}
+
+.michi-ground-grass {
+  background-color: #b9f6ca;
+  border-top: 2px solid #81c784;
+}
+
+.michi-ground-dirt {
+  background-color: #d7ccc8;
+  border-top: 2px solid #bcaaa4;
+}
