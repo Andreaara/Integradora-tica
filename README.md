@@ -1,2 +1,2 @@
-# Integradora-tica
+# Integradora-Ética
 VIDEJUEGO DE ÉTICA Y LEGISLACIÓN EN TECNOLOGÍAS DE LA INFORMACIÓN
